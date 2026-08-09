@@ -3,4 +3,4 @@
 ## Instrucions on installing WebCM and Cellmodeller to run simulations [here](https://github.com/RudgeLab/WebCM/blob/master/Documentation/INSTALL.md).
 
 * [Tutorial 1](https://github.com/DRAGGON-Lab/SimBOL/wiki/CM-Tutorial-1)
-* [Tutorial 2](url)
+* [Tutorial 2](https://github.com/DRAGGON-Lab/SimBOL/wiki/CM-Tutorial-2)
