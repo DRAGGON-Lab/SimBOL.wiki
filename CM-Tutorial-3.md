@@ -14,4 +14,7 @@ Press the start button on cell four and edit the parameters to fine tune simulat
 
 Open WebCM and create a new simulation. Click the Edit Source button and paste the generated script. Click the Save Source button. Then, in the simulation window, click the Restart button to run the simulation. 
 
+### Biophysics
+This script models the Lux-quorum sensing circuit. Using diffusible external chemicals to gate production of protein compounds, the expression of GFP is gated until there are enough cells in the colony that the production of the GFP-activating compound outpaces the loss to diffusion into the grid. Once enough cells have divided, the middle of the colony begins expressing GFP, which causes the cells to turn green.
+
 
