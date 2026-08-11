@@ -14,4 +14,7 @@ Press the start button on cell four and edit the parameters to fine tune simulat
 
 Open WebCM and create a new simulation. Click the Edit Source button and paste the generated script. Click the Save Source button. Then, in the simulation window, click the Restart button to run the simulation. 
 
+### Biophysics
+This script simulates the repression of RFP by TetR, which is repressed by the small molecule aTc. The non-diffusible external chemical aTc is set at an initial concentration across the simulation which does not change. The value selected for this concentration must be reasonable to see the expected results, as otherwise either RFP or TetR will grow much too large without the necessary repression. Each cell's color is calculated using its concentration of RFP.
+
 
