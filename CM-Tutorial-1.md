@@ -13,6 +13,9 @@ Download the BBa_01.xml from [here](https://github.com/DRAGGON-Lab/SimBOL/blob/m
 
 Press the start button on cell four and edit the parameters to fine tune simulations. To recreate the example, leave values at defaults. Click the Save Parameters button and then the Generate CellModeller Script button. Copy the output.
 
-Open WebCM and create a new simulation. Click the Edit Source button and paste the generated script. Click the Save Source button. Then, in the simulation window, click the Restart button to run the simulation. 
+Open WebCM and create a new simulation. Click the Edit Source button and paste the generated script. Click the Save Source button. Then, in the simulation window, click the Restart button to run the simulation.
+
+### Biophysics
+This script simulates the expression of GFP in a growing colony of E. coli. Cells grow at a specified rate and divide when they have enough volume. GFP production and expression is tracked in each cell, and color is calculated based on the level of protein in the cell.
 
 
