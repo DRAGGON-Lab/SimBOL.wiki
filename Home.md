@@ -6,3 +6,5 @@
 * [Tutorial 2](https://github.com/DRAGGON-Lab/SimBOL/wiki/CM-Tutorial-2)
 * [Tutorial 3](https://github.com/DRAGGON-Lab/SimBOL/wiki/CM-Tutorial-3)
 * [Tutorial 4](https://github.com/DRAGGON-Lab/SimBOL/wiki/CM-Tutorial-4)
+* [Tutorial 5](https://github.com/DRAGGON-Lab/SimBOL/wiki/CM-Tutorial-5)
+
