@@ -15,6 +15,5 @@ Press the start button on cell four and edit the parameters to fine tune simulat
 Open WebCM and create a new simulation. Click the Edit Source button and paste the generated script. Click the Save Source button. Then, in the simulation window, click the Restart button to run the simulation.
 
 ### Biophysics
-This script simulates the expression of GFP in a growing colony of E. coli. Cells grow at a specified rate and divide when they have enough volume. GFP production and expression is tracked in each cell, and color is calculated based on the level of protein in the cell.
-
+This script simulates the repression of GFP by LacI, which is repressed by the non-diffusible chemical IPTG. The initial supply of IPTG is set across the entire grid at the beginning of the script. This causes GFP expression to turn off when there are enough cells producing LacI, as IPTG can no longer repress enough LacI to keep GFP expression on.
 
