@@ -5,6 +5,8 @@
 ### Expected Results
 View the generated script [here](https://github.com/DRAGGON-Lab/SimBOL/blob/main/test/CM_BBa_01.py).  
 
+Generated simulation:
+
 ![Simulation](https://github.com/DRAGGON-Lab/SimBOL/blob/main/images/BBa_01.png)
 
 ### Instructions
