@@ -4,8 +4,8 @@
 
 ### Expected Results
 View the generated script [here](https://github.com/DRAGGON-Lab/SimBOL/blob/main/test/CM_BBa_01.py).  
-View the simulation results [here](https://github.com/DRAGGON-Lab/SimBOL/blob/main/images/BBa_01.png).
-![alt](https://github.com/DRAGGON-Lab/SimBOL/blob/main/images/BBa_01.png)
+
+![Simulation](https://github.com/DRAGGON-Lab/SimBOL/blob/main/images/BBa_01.png)
 
 ### Instructions
 In the Colab notebook, press the start button on cell one to setup the environment.
