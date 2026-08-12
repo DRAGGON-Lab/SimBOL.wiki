@@ -3,7 +3,11 @@
 ## Open the Colab notebook [here](https://colab.research.google.com/drive/1v3NV6Cz5RNTp0xLkVwg4ztZ84HLNHoOI#scrollTo=MonufBDOShn7).
 
 ### Expected Results
-View the generated script [here](https://github.com/DRAGGON-Lab/SimBOL/blob/main/test/CM_BBa_03.py).  
+View the generated script [here](https://github.com/DRAGGON-Lab/SimBOL/blob/main/test/CM_BBa_03.py). 
+
+Generated simulation:
+
+![Simulation](https://github.com/DRAGGON-Lab/SimBOL/blob/main/images/BBa_03.png) 
 
 ### Instructions
 In the Colab notebook, press the start button on cell one to setup the environment.
