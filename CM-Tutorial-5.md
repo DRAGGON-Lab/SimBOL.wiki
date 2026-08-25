@@ -7,7 +7,7 @@ View the generated script [here](https://github.com/DRAGGON-Lab/SimBOL/blob/main
 
 Generated simulation:
 
-![Simulation](https://github.com/DRAGGON-Lab/SimBOL/blob/main/images/BBa_04.png)
+![Simulation](https://github.com/DRAGGON-Lab/SimBOL/blob/main/images/BBa_0005.png)
 
 ### Instructions
 In the Colab notebook, press the start button on cell one to setup the environment.
